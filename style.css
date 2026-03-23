@@ -1,0 +1,94 @@
+body {
+  background-color: #313335;
+  color: #222;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 20px;
+  word-break: break-word;
+}
+
+#content {
+  max-width: 800px;
+  margin: auto;
+  background-color: #232525;
+  padding: 20px;
+  color: #eee;
+  box-shadow: 0 0 5px 3px #0002;
+  position: relative;
+  z-index: 2;
+}
+
+#content:after {
+  clear: both;
+}
+
+.button-container {
+  max-width: 800px;
+  display: flex;
+  justify-content: space-around;
+  margin: auto;
+}
+
+.button-container a {
+  padding: 0.5rem;
+  margin: 0.5rem;
+}
+
+.button-container a:hover {
+  background-color: #333;
+}
+
+pre {
+  font-size: 0.85rem;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+a {
+  color: white;
+}
+
+.subtitle {
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+h1 + .subtitle {
+  margin-top: -1.5rem;
+}
+
+img {
+  max-width: 50%;
+  clear: both;
+  float: right;
+}
+
+blockquote img {
+  float: none;
+}
+
+p {
+  float: none !important;
+}
+
+.pages {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+}
+
+.pages a {
+  display: block;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+  text-align: right;
+  transform: rotate(-45deg);
+  transform-origin: right;
+  color: lightgrey;
+  font-size: 0.75rem;
+}
+
+.pages a:hover {
+  background-color: #222;
+  color: white;
+}
